@@ -1,15 +1,16 @@
-let nota1, nota2, media, nome;
+const nota1sem=[], nota2sem=[], media=[], nome=[];
+let contador=0, qtdAluno;
 
-nome = prompt("Digite seu nome");
+qtdAluno = Number(prompt("Quantos alunos estão cadastrados?"))
+do {
+nome[contador] = prompt("Digite seu nome");
+nota1sem[contador] = Number(prompt("Informe sua primeira nota"));
+nota2sem[contador] = Number(prompt("Informe sua segunda nota"));
+media[contador] = (nota1sem[contador] + nota2sem[contador]) / 2;
+contador++;
+} while (contador != qtdAluno);
 
-nota1 = Number(prompt("Informe sua primeira nota"));
-nota2 = Number(prompt("Informe sua segunda nota"));
-
-
-media = (nota1 + nota2) / 2;
-
-alert(
-    "Nota 1: " + nota1 +
-    " | Nota 2: " + nota2 +
-    "| Média: " + media
-);
+do {
+    alert("Nome do aluno:" + nome[contador] + "\n Média" + media[contador]);
+    contador++;
+} while (contador!=qtdAluno);
